@@ -1,12 +1,5 @@
+[README (1).md](https://github.com/user-attachments/files/36249934/README.1.md)
 [README.md](https://github.com/user-attachments/files/36249771/README.md)
-<p align="center">
-  <img src="https://img.shields.io/badge/✦%20HAKU-064E3B?style=for-the-badge&labelColor=064E3B" alt="Haku" />
-  <img src="https://img.shields.io/badge/AI-15803D?style=for-the-badge&labelColor=15803D" alt="AI" />
-  <img src="https://img.shields.io/badge/✧-86EFAC?style=for-the-badge&labelColor=86EFAC" alt="Mint accent" />
-</p>
-
-<h1 align="center">◈ HAKU AI ◈</h1>
-
 <p align="center"><em>A quieter place to think. One workspace for AI chat, web search, and contextual memory.</em></p>
 
 <p align="center">
@@ -51,7 +44,6 @@
 - [Security notes](#security-notes)
 - [Acknowledgements](#acknowledgements)
 - [Roadmap and extension points](#roadmap-and-extension-points)
-- [License](#license)
 
 ---
 
@@ -803,6 +795,5 @@ The following are potential directions, not promises that these features already
 - Add more automated integration tests around provider failures, identity boundaries, and stream handling.
 
 <p align="center">
-  <strong>Haku AI</strong><br />
   Built with care, curiosity, and a focus on keeping things understandable.
 </p>
