@@ -1,0 +1,1 @@
+[2m6:50:06 am[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22m[2026-12-12T01:20:09.405Z]  @firebase/auth: Auth (13.5.0): Failed to initialize current user: FirebaseError: Firebase: An internal AuthError has occurred: DB_TIMEOUT (auth/internal-error).
