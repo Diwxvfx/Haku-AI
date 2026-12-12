@@ -72,12 +72,6 @@ The repository's implementation is the author's own work. AI-assisted resources 
 
 The screenshots below are the visual assets supplied for this repository.
 
-### Application banner
-
-<p align="center">
-  <img src="https://github.com/Diwxvfx/Haku-AI/blob/678a726254da2a8fe851d30117581f68974e78fb/Assets/Haku%20AI%20Mint%20Gradient%20Banner.png?raw=true" alt="Haku AI banner" width="100%" />
-</p>
-
 ### Chat and search interface
 
 <p align="center">
