@@ -804,12 +804,6 @@ The following are potential directions, not promises that these features already
 - Expand attachment support only with appropriate validation, storage, access control, and lifecycle handling.
 - Add more automated integration tests around provider failures, identity boundaries, and stream handling.
 
-## License
-
-No license terms are asserted here. Add a `LICENSE` file and update this section if you intend to grant others permission to use, modify, and distribute the project.
-
----
-
 <p align="center">
   <strong>Haku AI</strong><br />
   Built with care, curiosity, and a focus on keeping things understandable.
