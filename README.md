@@ -72,7 +72,7 @@ The screenshots below are the visual assets supplied for this repository.
 ### Chat and search interface
 
 <p align="center">
-  <img src="https://github.com/Diwxvfx/Haku-AI/blob/f941a1e5910daeccb1cbb8ee79c8d461c5fa4e39/Assets/Haku%20AI%20Chat%20and%20Search%20Interface.png?raw=true" alt="Haku AI chat and search interface preview" width="100%" />
+  <img src="https://github.com/Diwxvfx/Haku-AI/blob/28589cea312e3d722a031b9e6a60deb8be04e611/Assets/Haku%20AI%20Quiet%20Workspace%20UI%20Collection.png?raw=true" alt="Haku AI chat and search interface preview" width="100%" />
 </p>
 
 ## Acknowledgements
