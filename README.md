@@ -1,10 +1,17 @@
-[README (1).md](https://github.com/user-attachments/files/36249934/README.1.md)
-[README.md](https://github.com/user-attachments/files/36249771/README.md)
-<p align="center"><em>A quieter place to think. One workspace for AI chat, web search, and contextual memory.</em></p>
+[README.md](https://github.com/user-attachments/files/36250157/README.md)
+$$
+{\scriptstyle
+\begin{array}{c}
+{\color[HTML]{064E3B} \blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\mkern8mu\phantom{\blacksquare}\blacksquare\blacksquare\blacksquare\phantom{\blacksquare}\mkern8mu\blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\mkern8mu\blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare}\mkern28mu{\color[HTML]{8ECDB3} \phantom{\blacksquare}\blacksquare\blacksquare\blacksquare\phantom{\blacksquare}\mkern8mu\blacksquare\blacksquare\blacksquare\blacksquare\blacksquare} \\[-0.35em]{\color[HTML]{064E3B} \blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\mkern8mu\blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\mkern8mu\blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\phantom{\blacksquare}\mkern8mu\blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare}\mkern28mu{\color[HTML]{8ECDB3} \blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\mkern8mu\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\phantom{\blacksquare}\phantom{\blacksquare}} \\[-0.35em]{\color[HTML]{064E3B} \blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\mkern8mu\blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\mkern8mu\blacksquare\phantom{\blacksquare}\blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\mkern8mu\blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare}\mkern28mu{\color[HTML]{8ECDB3} \blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\mkern8mu\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\phantom{\blacksquare}\phantom{\blacksquare}} \\[-0.35em]{\color[HTML]{064E3B} \blacksquare\blacksquare\blacksquare\blacksquare\blacksquare\mkern8mu\blacksquare\blacksquare\blacksquare\blacksquare\blacksquare\mkern8mu\blacksquare\blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\mkern8mu\blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare}\mkern28mu{\color[HTML]{8ECDB3} \blacksquare\blacksquare\blacksquare\blacksquare\blacksquare\mkern8mu\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\phantom{\blacksquare}\phantom{\blacksquare}} \\[-0.35em]{\color[HTML]{064E3B} \blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\mkern8mu\blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\mkern8mu\blacksquare\phantom{\blacksquare}\blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\mkern8mu\blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare}\mkern28mu{\color[HTML]{8ECDB3} \blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\mkern8mu\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\phantom{\blacksquare}\phantom{\blacksquare}} \\[-0.35em]{\color[HTML]{064E3B} \blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\mkern8mu\blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\mkern8mu\blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\phantom{\blacksquare}\mkern8mu\blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare}\mkern28mu{\color[HTML]{8ECDB3} \blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\mkern8mu\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\phantom{\blacksquare}\phantom{\blacksquare}} \\[-0.35em]{\color[HTML]{064E3B} \blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\mkern8mu\blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\mkern8mu\blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\mkern8mu\phantom{\blacksquare}\blacksquare\blacksquare\blacksquare\phantom{\blacksquare}}\mkern28mu{\color[HTML]{8ECDB3} \blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\mkern8mu\blacksquare\blacksquare\blacksquare\blacksquare\blacksquare}
+\end{array}
+}
+$$
 
 <p align="center">
   <img src="https://github.com/Diwxvfx/Haku-AI/blob/678a726254da2a8fe851d30117581f68974e78fb/Assets/Haku%20AI%20Mint%20Gradient%20Banner.png?raw=true" alt="Haku AI — project banner" width="100%" />
 </p>
+
+<p align="center"><em>A quieter place to think. One workspace for AI chat, web search, and contextual memory.</em></p>
 
 <p align="center"><strong>A full-stack AI workspace, designed and implemented by its author.</strong></p>
 
@@ -22,7 +29,6 @@
 ## Contents
 
 - [Overview](#overview)
-- [Interface preview](#interface-preview)
 - [Features](#features)
 - [Technology stack](#technology-stack)
 - [How Haku AI works](#how-haku-ai-works)
@@ -42,8 +48,9 @@
 - [Testing and checks](#testing-and-checks)
 - [Troubleshooting](#troubleshooting)
 - [Security notes](#security-notes)
-- [Acknowledgements](#acknowledgements)
 - [Roadmap and extension points](#roadmap-and-extension-points)
+- [Interface preview](#interface-preview)
+- [Acknowledgements](#acknowledgements)
 
 ---
 
@@ -63,43 +70,6 @@ The repository's implementation is the author's own work. AI-assisted resources 
 - Make streamed answers feel responsive without requiring a separate real-time infrastructure service.
 - Provide contextual continuity without claiming to implement an unrestricted semantic-memory system.
 - Keep the architecture understandable and practical to run locally.
-
-## Interface preview
-
-The screenshots below are the visual assets supplied for this repository.
-
-### Chat and search interface
-
-<p align="center">
-  <img src="https://github.com/Diwxvfx/Haku-AI/blob/678a726254da2a8fe851d30117581f68974e78fb/Assets/Haku%20AI%20Chat%20and%20Search%20Interface.png?raw=true" alt="Haku AI chat and search interface preview" width="100%" />
-</p>
-
-## Acknowledgements
-
-Haku AI is an independently implemented project. I want to acknowledge the people and open-source resources whose work helped me think through parts of the design and engineering process.
-
-### UI/UX Pro Max
-
-Thank you to the maintainers and contributors of **UI/UX Pro Max** for providing a structured design reference. It helped guide design exploration around visual hierarchy, product layout, interface patterns, accessibility, status communication, and microcopy. The final design direction and implementation decisions were made by the project author.
-
-- Repository: <https://github.com/nextlevelbuilder/ui-ux-pro-max-skill>
-
-### Ponytail
-
-Thank you to the creator and maintainers of **Ponytail** for the practical, minimal-change mindset. Its emphasis on solving the actual problem without adding unnecessary complexity helped shape how I evaluated implementation choices and future extension points.
-
-- Repository: The exact upstream repository URL was not included in the supplied project notes. I have intentionally left it unlinked rather than risk crediting an unrelated project; add the source URL you used when you have it.
-
-### Matt Pocock
-
-Thank you to **[Matt Pocock](https://www.mattpocock.com/)** for the educational content and TypeScript/React engineering principles that informed the project's approach to typed boundaries, explicit data contracts, and maintainable frontend code. The project applies those ideas in its own implementation.
-
-- Website: <https://www.mattpocock.com/>
-- GitHub: <https://github.com/mattpocock>
-
-### A note on authorship
-
-These acknowledgements recognize guidance, teaching, and design references. They do not imply that the named people or repositories authored, reviewed, endorsed, or maintain Haku AI. All application code and final product decisions belong to the project author.
 
 ## Features
 
@@ -793,6 +763,43 @@ The following are potential directions, not promises that these features already
 - Add more model providers or model configuration through a clear backend adapter interface.
 - Expand attachment support only with appropriate validation, storage, access control, and lifecycle handling.
 - Add more automated integration tests around provider failures, identity boundaries, and stream handling.
+
+## Interface preview
+
+The screenshots below are the visual assets supplied for this repository.
+
+### Chat and search interface
+
+<p align="center">
+  <img src="https://github.com/Diwxvfx/Haku-AI/blob/678a726254da2a8fe851d30117581f68974e78fb/Assets/Haku%20AI%20Chat%20and%20Search%20Interface.png?raw=true" alt="Haku AI chat and search interface preview" width="100%" />
+</p>
+
+## Acknowledgements
+
+Haku AI is an independently implemented project. I want to acknowledge the people and open-source resources whose work helped me think through parts of the design and engineering process.
+
+### UI/UX Pro Max
+
+Thank you to the maintainers and contributors of **UI/UX Pro Max** for providing a structured design reference. It helped guide design exploration around visual hierarchy, product layout, interface patterns, accessibility, status communication, and microcopy. The final design direction and implementation decisions were made by the project author.
+
+- Repository: <https://github.com/nextlevelbuilder/ui-ux-pro-max-skill>
+
+### Ponytail
+
+Thank you to the creator and maintainers of **Ponytail** for the practical, minimal-change mindset. Its emphasis on solving the actual problem without adding unnecessary complexity helped shape how I evaluated implementation choices and future extension points.
+
+- Repository: The exact upstream repository URL was not included in the supplied project notes. I have intentionally left it unlinked rather than risk crediting an unrelated project; add the source URL you used when you have it.
+
+### Matt Pocock
+
+Thank you to **[Matt Pocock](https://www.mattpocock.com/)** for the educational content and TypeScript/React engineering principles that informed the project's approach to typed boundaries, explicit data contracts, and maintainable frontend code. The project applies those ideas in its own implementation.
+
+- Website: <https://www.mattpocock.com/>
+- GitHub: <https://github.com/mattpocock>
+
+### A note on authorship
+
+These acknowledgements recognize guidance, teaching, and design references. They do not imply that the named people or repositories authored, reviewed, endorsed, or maintain Haku AI. All application code and final product decisions belong to the project author.
 
 <p align="center">
   Built with care, curiosity, and a focus on keeping things understandable.
