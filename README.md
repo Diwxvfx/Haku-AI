@@ -1,12 +1,19 @@
-[README_Haku_AI_corrected.md](https://github.com/user-attachments/files/36250378/README_Haku_AI_corrected.md)
-<pre align="center" style="line-height:1.05;">
-<span style="color:#064E3B">█   █  ███  █   █ █   █</span>   <span style="color:#8ECDB3"> ███  █████</span>
-<span style="color:#064E3B">█   █ █   █ █  █  █   █</span>   <span style="color:#8ECDB3">█   █   █  </span>
-<span style="color:#064E3B">█   █ █   █ █ █   █   █</span>   <span style="color:#8ECDB3">█   █   █  </span>
-<span style="color:#064E3B">█████ █████ ██    █   █</span>   <span style="color:#8ECDB3">█████   █  </span>
-<span style="color:#064E3B">█   █ █   █ █ █   █   █</span>   <span style="color:#8ECDB3">█   █   █  </span>
-<span style="color:#064E3B">█   █ █   █ █  █  █   █</span>   <span style="color:#8ECDB3">█   █   █  </span>
-<span style="color:#064E3B">█   █ █   █ █   █  ███ </span>   <span style="color:#8ECDB3">█   █ █████</span>
+[README_Haku_AI_Final.md](https://github.com/user-attachments/files/36250453/README_Haku_AI_Final.md)
+<pre align="center" style="line-height:1.05; font-weight:700;">
+<span style="color:#064E3B">       .       ·        ░▒▓▒░        ·       .        ░▒▓▒░
+    ╱╲     ╱▒▒▒▒▒╲     ╱╲     ╱▒▒▒▒▒╲     ╱╲     ╱▒▒▒▒▒╲
+  ╱▒▒▒▒╲ ╱▒▒▒▒▒▒▒▒╲ ╱▒▒▒▒╲ ╱▒▒▒▒▒▒▒▒╲ ╱▒▒▒▒╲ ╱▒▒▒▒▒▒▒▒╲
+       ║       ║          ║       ║          ║       ║
+</span><span style="color:#064E3B">██╗  ██╗ █████╗ ██╗  ██╗██╗   ██╗</span>    <span style="color:#8ECDB3">█████╗ ██╗
+</span><span style="color:#064E3B">██║  ██║██╔══██╗██║ ██╔╝██║   ██║</span>    <span style="color:#8ECDB3">██╔══██╗██║
+</span><span style="color:#064E3B">███████║███████║█████╔╝ ██║   ██║</span>    <span style="color:#8ECDB3">███████║██║
+</span><span style="color:#064E3B">██╔══██║██╔══██║██╔═██╗██║   ██║</span>    <span style="color:#8ECDB3">██╔══██║██║
+</span><span style="color:#064E3B">██║  ██║██║  ██║██║  ██╗╚██████╔╝</span>    <span style="color:#8ECDB3">██║  ██║██║
+</span><span style="color:#064E3B">╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝ ╚═════╝ </span>    <span style="color:#8ECDB3">╚═╝  ╚═╝╚═╝</span>
+<span style="color:#064E3B">       ║       ║          ║       ║          ║       ║
+  ╲▒▒▒▒╱ ╲▒▒▒▒▒▒▒▒╱ ╲▒▒▒▒╱ ╲▒▒▒▒▒▒▒▒╱ ╲▒▒▒▒╱ ╲▒▒▒▒▒▒▒▒╱
+    ╲╱     ╲▒▒▒▒▒╱     ╲╱     ╲▒▒▒▒▒╱     ╲╱     ╲▒▒▒▒▒╱
+</span><span style="color:#8ECDB3">                 ◈  AI CHAT  /  WEB SEARCH  /  CONTEXT  ◈</span>
 </pre>
 
 <p align="center">
@@ -31,6 +38,8 @@
 ## Contents
 
 - [Overview](#overview)
+- [Interface preview](#interface-preview)
+- [Acknowledgements](#acknowledgements)
 - [Features](#features)
 - [Technology stack](#technology-stack)
 - [How Haku AI works](#how-haku-ai-works)
@@ -51,8 +60,6 @@
 - [Troubleshooting](#troubleshooting)
 - [Security notes](#security-notes)
 - [Roadmap and extension points](#roadmap-and-extension-points)
-- [Interface preview](#interface-preview)
-- [Acknowledgements](#acknowledgements)
 
 ---
 
@@ -72,6 +79,48 @@ The repository's implementation is the author's own work. AI-assisted resources 
 - Make streamed answers feel responsive without requiring a separate real-time infrastructure service.
 - Provide contextual continuity without claiming to implement an unrestricted semantic-memory system.
 - Keep the architecture understandable and practical to run locally.
+
+
+## Interface preview
+
+The screenshots below are the visual assets supplied for this repository.
+
+### Chat and search interface
+
+<p align="center">
+  <img src="https://github.com/Diwxvfx/Haku-AI/blob/678a726254da2a8fe851d30117581f68974e78fb/Assets/Haku%20AI%20Chat%20and%20Search%20Interface.png?raw=true" alt="Haku AI chat and search interface preview" width="100%" />
+</p>
+
+## Acknowledgements
+
+Haku AI is an independently implemented project. I want to acknowledge the people and open-source resources whose work helped me think through parts of the design and engineering process.
+
+### UI/UX Pro Max
+
+Thank you to the maintainers and contributors of **UI/UX Pro Max** for providing a structured design reference. It helped guide design exploration around visual hierarchy, product layout, interface patterns, accessibility, status communication, and microcopy. The final design direction and implementation decisions were made by the project author.
+
+- Repository: <https://github.com/nextlevelbuilder/ui-ux-pro-max-skill>
+
+### Ponytail
+
+Thank you to the creator and maintainers of **Ponytail** for the practical, minimal-change mindset. Its emphasis on solving the actual problem without adding unnecessary complexity helped shape how I evaluated implementation choices and future extension points.
+
+- Repository: The exact upstream repository URL was not included in the supplied project notes. I have intentionally left it unlinked rather than risk crediting an unrelated project; add the source URL you used when you have it.
+
+### Matt Pocock
+
+Thank you to **[Matt Pocock](https://www.mattpocock.com/)** for the educational content and TypeScript/React engineering principles that informed the project's approach to typed boundaries, explicit data contracts, and maintainable frontend code. The project applies those ideas in its own implementation.
+
+- Website: <https://www.mattpocock.com/>
+- GitHub: <https://github.com/mattpocock>
+
+### A note on authorship
+
+These acknowledgements recognize guidance, teaching, and design references. They do not imply that the named people or repositories authored, reviewed, endorsed, or maintain Haku AI. All application code and final product decisions belong to the project author.
+
+<p align="center">
+  Built with care, curiosity, and a focus on keeping things understandable.
+</p>
 
 ## Features
 
@@ -766,43 +815,3 @@ The following are potential directions, not promises that these features already
 - Expand attachment support only with appropriate validation, storage, access control, and lifecycle handling.
 - Add more automated integration tests around provider failures, identity boundaries, and stream handling.
 
-## Interface preview
-
-The screenshots below are the visual assets supplied for this repository.
-
-### Chat and search interface
-
-<p align="center">
-  <img src="https://github.com/Diwxvfx/Haku-AI/blob/678a726254da2a8fe851d30117581f68974e78fb/Assets/Haku%20AI%20Chat%20and%20Search%20Interface.png?raw=true" alt="Haku AI chat and search interface preview" width="100%" />
-</p>
-
-## Acknowledgements
-
-Haku AI is an independently implemented project. I want to acknowledge the people and open-source resources whose work helped me think through parts of the design and engineering process.
-
-### UI/UX Pro Max
-
-Thank you to the maintainers and contributors of **UI/UX Pro Max** for providing a structured design reference. It helped guide design exploration around visual hierarchy, product layout, interface patterns, accessibility, status communication, and microcopy. The final design direction and implementation decisions were made by the project author.
-
-- Repository: <https://github.com/nextlevelbuilder/ui-ux-pro-max-skill>
-
-### Ponytail
-
-Thank you to the creator and maintainers of **Ponytail** for the practical, minimal-change mindset. Its emphasis on solving the actual problem without adding unnecessary complexity helped shape how I evaluated implementation choices and future extension points.
-
-- Repository: The exact upstream repository URL was not included in the supplied project notes. I have intentionally left it unlinked rather than risk crediting an unrelated project; add the source URL you used when you have it.
-
-### Matt Pocock
-
-Thank you to **[Matt Pocock](https://www.mattpocock.com/)** for the educational content and TypeScript/React engineering principles that informed the project's approach to typed boundaries, explicit data contracts, and maintainable frontend code. The project applies those ideas in its own implementation.
-
-- Website: <https://www.mattpocock.com/>
-- GitHub: <https://github.com/mattpocock>
-
-### A note on authorship
-
-These acknowledgements recognize guidance, teaching, and design references. They do not imply that the named people or repositories authored, reviewed, endorsed, or maintain Haku AI. All application code and final product decisions belong to the project author.
-
-<p align="center">
-  Built with care, curiosity, and a focus on keeping things understandable.
-</p>
