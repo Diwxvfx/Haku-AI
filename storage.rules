@@ -1,0 +1,11 @@
+rules_version = '2';
+
+service firebase.storage {
+  match /b/{bucket}/o {
+    // Haku uploads and reads files through the FastAPI backend using the
+    // Firebase Admin SDK. Browsers get no direct Storage access.
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}

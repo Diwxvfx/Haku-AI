@@ -1,0 +1,12 @@
+INFO:     Will watch for changes in these directories: ['C:\\Users\\diwak\\Downloads\\HAKU-AI\\backend']
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [34136] using WatchFiles
+INFO:     Started server process [19340]
+INFO:     Waiting for application startup.
+2026-12-12 06:42:20,981 WARNING app.firebase_auth: Firebase Admin credentials are missing. Auth verification will work, but profiles, chats, and admin key usage will use local SQLite.
+2026-12-12 06:42:20,988 INFO app.store: Haku storage: SQLite at C:\Users\diwak\Downloads\HAKU-AI\backend\data\haku.db
+2026-12-12 06:42:20,988 INFO haku: Auth: Firebase project haku-ai-research-agent | Firestore credentials: no | storage: sqlite
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'app\config.py'. Reloading...
+2026-12-12 07:13:22,475 INFO httpx: HTTP Request: POST https://api.tavily.com/search "HTTP/1.1 200 OK"
+2026-12-12 07:13:22,482 INFO app.tavily: Tavily search succeeded with key #2 (2/1000 used).

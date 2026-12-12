@@ -1,0 +1,144 @@
+INFO:     127.0.0.1:49911 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49914 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65368 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65370 - "GET /api/chats HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:65370 - "GET /api/chats HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:65370 - "GET /api/admin/status HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:61100 - "GET /health HTTP/1.1" 404 Not Found
+ INFO:     127.0.0.1:58121 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55828 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52941 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49705 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53076 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52797 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63302 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49830 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58626 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58635 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50477 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50488 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60676 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57653 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56664 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62481 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60203 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60205 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60217 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60224 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60239 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52597 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52619 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52627 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57376 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50729 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50747 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63793 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63372 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63377 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52123 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52130 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62612 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64931 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64145 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62158 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60212 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60213 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59817 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59823 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59834 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56189 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56200 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56211 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57608 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54883 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61260 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65481 - "GET /assets/index-DOkrntRW.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61260 - "GET /assets/index-d3b6Attx.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65481 - "GET /favicon.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65485 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61791 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56489 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56493 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50274 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50588 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49362 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54586 - "POST /api/auth/session HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:52781 - "POST /api/auth/session HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:52781 - "POST /api/auth/session HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:52781 - "GET /api/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52781 - "GET /api/chats HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:52781 - "POST /api/auth/session HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:52781 - "GET /api/chats HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:63302 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62244 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49698 - "GET /api/chats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61081 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57675 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58716 - "GET /api/chats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55446 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55451 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57516 - "GET /api/chats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57520 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54838 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59025 - "GET /api/chats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59032 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59033 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62841 - "POST /api/chats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62841 - "POST /api/search HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62841 - "GET /api/chats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50619 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52443 - "GET /api/chats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63790 - "GET /api/chats/4c2ec7e58bda4b58898284898a2d39e6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63300 - "OPTIONS /api/auth/session HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63301 - "OPTIONS /api/auth/session HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63300 - "POST /api/auth/session HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:63302 - "POST /api/auth/session HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:63302 - "POST /api/auth/session HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:63302 - "POST /api/auth/session HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:63306 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63302 - "OPTIONS /api/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63300 - "OPTIONS /api/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63301 - "GET /api/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63300 - "GET /api/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63300 - "OPTIONS /api/chats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63301 - "GET /api/chats HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:63301 - "GET /api/chats HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:58684 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58689 - "POST /api/auth/session HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58693 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54926 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53091 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51082 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51812 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51820 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56747 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56749 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57355 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59951 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59961 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59971 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54713 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57056 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57065 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49682 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49696 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50296 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56987 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56515 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63300 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64301 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56667 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65157 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64057 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49680 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64214 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64831 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64842 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53026 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52950 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64934 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65413 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52227 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60894 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62235 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65032 - "GET /health HTTP/1.1" 404 Not Found
