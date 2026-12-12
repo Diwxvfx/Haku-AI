@@ -1,11 +1,17 @@
-[README.md](https://github.com/user-attachments/files/36250157/README.md)
-$$
-{\scriptstyle
-\begin{array}{c}
-{\color[HTML]{064E3B} \blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\mkern8mu\phantom{\blacksquare}\blacksquare\blacksquare\blacksquare\phantom{\blacksquare}\mkern8mu\blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\mkern8mu\blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare}\mkern28mu{\color[HTML]{8ECDB3} \phantom{\blacksquare}\blacksquare\blacksquare\blacksquare\phantom{\blacksquare}\mkern8mu\blacksquare\blacksquare\blacksquare\blacksquare\blacksquare} \\[-0.35em]{\color[HTML]{064E3B} \blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\mkern8mu\blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\mkern8mu\blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\phantom{\blacksquare}\mkern8mu\blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare}\mkern28mu{\color[HTML]{8ECDB3} \blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\mkern8mu\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\phantom{\blacksquare}\phantom{\blacksquare}} \\[-0.35em]{\color[HTML]{064E3B} \blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\mkern8mu\blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\mkern8mu\blacksquare\phantom{\blacksquare}\blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\mkern8mu\blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare}\mkern28mu{\color[HTML]{8ECDB3} \blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\mkern8mu\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\phantom{\blacksquare}\phantom{\blacksquare}} \\[-0.35em]{\color[HTML]{064E3B} \blacksquare\blacksquare\blacksquare\blacksquare\blacksquare\mkern8mu\blacksquare\blacksquare\blacksquare\blacksquare\blacksquare\mkern8mu\blacksquare\blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\mkern8mu\blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare}\mkern28mu{\color[HTML]{8ECDB3} \blacksquare\blacksquare\blacksquare\blacksquare\blacksquare\mkern8mu\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\phantom{\blacksquare}\phantom{\blacksquare}} \\[-0.35em]{\color[HTML]{064E3B} \blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\mkern8mu\blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\mkern8mu\blacksquare\phantom{\blacksquare}\blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\mkern8mu\blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare}\mkern28mu{\color[HTML]{8ECDB3} \blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\mkern8mu\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\phantom{\blacksquare}\phantom{\blacksquare}} \\[-0.35em]{\color[HTML]{064E3B} \blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\mkern8mu\blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\mkern8mu\blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\phantom{\blacksquare}\mkern8mu\blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare}\mkern28mu{\color[HTML]{8ECDB3} \blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\mkern8mu\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\phantom{\blacksquare}\phantom{\blacksquare}} \\[-0.35em]{\color[HTML]{064E3B} \blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\mkern8mu\blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\mkern8mu\blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\mkern8mu\phantom{\blacksquare}\blacksquare\blacksquare\blacksquare\phantom{\blacksquare}}\mkern28mu{\color[HTML]{8ECDB3} \blacksquare\phantom{\blacksquare}\phantom{\blacksquare}\phantom{\blacksquare}\blacksquare\mkern8mu\blacksquare\blacksquare\blacksquare\blacksquare\blacksquare}
-\end{array}
-}
-$$
+[README.md](https://github.com/user-attachments/files/36250277/README.md)
+<pre align="center"><span style="color:#064E3B">█   █  ███  █   █ █   █
+█   █ █   █ █  ██ █   █
+█   █ █   █ █ ██  █   █
+█████ █████ ██    █   █
+█   █ █   █ █ ██  █   █
+█   █ █   █ █  ██ █   █
+█   █ █   █ █   █  ███ </span>    <span style="color:#8ECDB3"> ███  █████
+█   █   █  
+█   █   █  
+█████   █  
+█   █   █  
+█   █   █  
+█   █ █████</span></pre>
 
 <p align="center">
   <img src="https://github.com/Diwxvfx/Haku-AI/blob/678a726254da2a8fe851d30117581f68974e78fb/Assets/Haku%20AI%20Mint%20Gradient%20Banner.png?raw=true" alt="Haku AI — project banner" width="100%" />
