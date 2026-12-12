@@ -1,17 +1,13 @@
-[README.md](https://github.com/user-attachments/files/36250277/README.md)
-<pre align="center"><span style="color:#064E3B">█   █  ███  █   █ █   █
-█   █ █   █ █  ██ █   █
-█   █ █   █ █ ██  █   █
-█████ █████ ██    █   █
-█   █ █   █ █ ██  █   █
-█   █ █   █ █  ██ █   █
-█   █ █   █ █   █  ███ </span>    <span style="color:#8ECDB3"> ███  █████
-█   █   █  
-█   █   █  
-█████   █  
-█   █   █  
-█   █   █  
-█   █ █████</span></pre>
+[README_Haku_AI_corrected.md](https://github.com/user-attachments/files/36250378/README_Haku_AI_corrected.md)
+<pre align="center" style="line-height:1.05;">
+<span style="color:#064E3B">█   █  ███  █   █ █   █</span>   <span style="color:#8ECDB3"> ███  █████</span>
+<span style="color:#064E3B">█   █ █   █ █  █  █   █</span>   <span style="color:#8ECDB3">█   █   █  </span>
+<span style="color:#064E3B">█   █ █   █ █ █   █   █</span>   <span style="color:#8ECDB3">█   █   █  </span>
+<span style="color:#064E3B">█████ █████ ██    █   █</span>   <span style="color:#8ECDB3">█████   █  </span>
+<span style="color:#064E3B">█   █ █   █ █ █   █   █</span>   <span style="color:#8ECDB3">█   █   █  </span>
+<span style="color:#064E3B">█   █ █   █ █  █  █   █</span>   <span style="color:#8ECDB3">█   █   █  </span>
+<span style="color:#064E3B">█   █ █   █ █   █  ███ </span>   <span style="color:#8ECDB3">█   █ █████</span>
+</pre>
 
 <p align="center">
   <img src="https://github.com/Diwxvfx/Haku-AI/blob/678a726254da2a8fe851d30117581f68974e78fb/Assets/Haku%20AI%20Mint%20Gradient%20Banner.png?raw=true" alt="Haku AI — project banner" width="100%" />
